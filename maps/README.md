@@ -301,3 +301,16 @@ Jewish Autonomous Oblast is available under Russia after refreshing the map list
 | [Чукотский автономный округ](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/chukotka_autonomous_okrug.osm.pbf) | Chukotka Autonomous Okrug | 2.15 | 4581 |
 | [Ямало-Ненецкий автономный округ](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/yamalo_nenets_autonomous_okrug.osm.pbf) | Yamalo-Nenets Autonomous Okrug | 4.92 | 30075 |
 | [Ярославская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast.osm.pbf) | Yaroslavl Oblast | 4.31 | 64691 |
+
+## Республика Казахстан / Republic of Kazakhstan
+
+Для всей страны установите обе части. Граница автоматического выбора проходит по 70° в. д. По обе стороны сохранены дополнительные дорожные ячейки для прогноза пути.
+
+Install both parts for nationwide coverage. Both include extra road cells along the boundary at 70° E.
+
+| Карта | Map | MiB | Cells |
+|---|---|---:|---:|
+| Казахстан - Запад | Kazakhstan West | 20.72 | 134856 |
+| Казахстан - Восток | Kazakhstan East | 22.51 | 118862 |
+
+[OpenStreetMap contributors via Geofabrik](https://download.geofabrik.de/asia/kazakhstan/kazakhstan-261208.osm.pbf) · ODbL 1.0 · 495,326 ways · 250,655 distinct cells.
