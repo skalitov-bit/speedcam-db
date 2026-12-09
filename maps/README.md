@@ -226,3 +226,78 @@ Amur Oblast is available under Russia after refreshing the map list. Download it
 В приложении: настройки карт → обновить список → Россия → Еврейская автономная область → скачать. Порядок регионов России определяется расстоянием от Москвы. Карта дорожной сети хранится отдельно от базы камер и подключается автоматически по координатам; обновление приложения не требуется.
 
 Jewish Autonomous Oblast is available under Russia after refreshing the map list. Download it from Settings → Maps → Russia. The road package is separate from camera data; no application update is required.
+
+## Региональные карты / Regional road maps · 2026-12-09
+
+Настройки → Карты городов → Обновить список → Россия. Скачивайте нужные регионы по отдельности. / Refresh the map list in Settings → City maps → Russia and download individual regions.
+
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0. [Региональные выгрузки / Regional extracts](https://download.openstreetmap.fr/extracts/russia/).
+
+| Регион | Region | МиБ / MiB | Линий / Ways |
+|---|---|---:|---:|
+| [Алтайский край](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/altai_krai.osm.pbf) | Altai Krai | 8.63 | 98459 |
+| [Астраханская область](https://download.openstreetmap.fr/extracts/russia/southern_federal_district/astrakhan_oblast.osm.pbf) | Astrakhan Oblast | 2.19 | 28422 |
+| [Белгородская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/belgorod_oblast.osm.pbf) | Belgorod Oblast | 3.87 | 57744 |
+| [Брянская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/bryansk_oblast.osm.pbf) | Bryansk Oblast | 3.83 | 49453 |
+| [Владимирская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/vladimir_oblast.osm.pbf) | Vladimir Oblast | 4.22 | 73707 |
+| [Волгоградская область](https://download.openstreetmap.fr/extracts/russia/southern_federal_district/volgograd_oblast.osm.pbf) | Volgograd Oblast | 6.65 | 88397 |
+| [Воронежская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/voronezh_oblast.osm.pbf) | Voronezh Oblast | 6.13 | 79922 |
+| [Забайкальский край](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/zabaykalsky_krai.osm.pbf) | Zabaykalsky Krai | 5.44 | 40520 |
+| [Ивановская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/ivanovo_oblast.osm.pbf) | Ivanovo Oblast | 2.72 | 39564 |
+| [Иркутская область](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/irkutsk_oblast.osm.pbf) | Irkutsk Oblast | 10.43 | 101516 |
+| [Кабардино-Балкарская Республика](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/kabardino_balkar_republic.osm.pbf) | Kabardino-Balkar Republic | 1.20 | 19706 |
+| [Калининградская область](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/kaliningrad_oblast.osm.pbf) | Kaliningrad Oblast | 2.41 | 48105 |
+| [Калужская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/kaluga_oblast.osm.pbf) | Kaluga Oblast | 4.21 | 62625 |
+| [Камчатский край](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/kamchatka_krai.osm.pbf) | Kamchatka Krai | 1.64 | 16013 |
+| [Карачаево-Черкесская Республика](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/karachay_cherkess_republic.osm.pbf) | Karachay-Cherkess Republic | 1.03 | 13311 |
+| [Кемеровская область — Кузбасс](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/kemerovo_oblast.osm.pbf) | Kemerovo Oblast | 5.80 | 79711 |
+| [Кировская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/kirov_oblast.osm.pbf) | Kirov Oblast | 6.40 | 71743 |
+| [Костромская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/kostroma_oblast.osm.pbf) | Kostroma Oblast | 2.76 | 31821 |
+| [Красноярский край](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/krasnoyarsk_krai.osm.pbf) | Krasnoyarsk Krai | 10.17 | 102217 |
+| [Курганская область](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/kurgan_oblast.osm.pbf) | Kurgan Oblast | 3.34 | 34021 |
+| [Липецкая область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/lipetsk_oblast.osm.pbf) | Lipetsk Oblast | 3.76 | 50826 |
+| [Магаданская область](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/magadan_oblast.osm.pbf) | Magadan Oblast | 1.88 | 8777 |
+| [Мурманская область](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/murmansk_oblast.osm.pbf) | Murmansk Oblast | 2.88 | 28204 |
+| [Ненецкий автономный округ](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/nenets_autonomous_okrug.osm.pbf) | Nenets Autonomous Okrug | 0.85 | 4145 |
+| [Нижегородская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/nizhny_novgorod_oblast.osm.pbf) | Nizhny Novgorod Oblast | 7.75 | 123522 |
+| [Новосибирская область](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/novosibirsk_oblast.osm.pbf) | Novosibirsk Oblast | 6.41 | 80417 |
+| [Омская область](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/omsk_oblast.osm.pbf) | Omsk Oblast | 5.84 | 82900 |
+| [Оренбургская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/orenburg_oblast.osm.pbf) | Orenburg Oblast | 6.72 | 73004 |
+| [Орловская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/oryol_oblast.osm.pbf) | Oryol Oblast | 3.05 | 35424 |
+| [Пензенская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/penza_oblast.osm.pbf) | Penza Oblast | 3.42 | 47096 |
+| [Псковская область](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/pskov_oblast.osm.pbf) | Pskov Oblast | 5.51 | 51253 |
+| [Республика Адыгея](https://download.openstreetmap.fr/extracts/russia/southern_federal_district/adygea_republic.osm.pbf) | Adygea Republic | 1.44 | 28863 |
+| [Республика Алтай](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/altai_republic.osm.pbf) | Altai Republic | 1.44 | 14677 |
+| [Республика Башкортостан](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/bashkortostan_republic.osm.pbf) | Bashkortostan Republic | 11.36 | 136018 |
+| [Республика Бурятия](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/buryatia_republic.osm.pbf) | Buryatia Republic | 3.76 | 35324 |
+| [Республика Дагестан](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/dagestan_republic.osm.pbf) | Dagestan Republic | 4.97 | 64534 |
+| [Республика Ингушетия](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/ingushetia_republic.osm.pbf) | Ingushetia Republic | 0.51 | 8968 |
+| [Республика Калмыкия](https://download.openstreetmap.fr/extracts/russia/southern_federal_district/kalmykia_republic.osm.pbf) | Kalmykia Republic | 1.31 | 9738 |
+| [Республика Карелия](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/karelia_republic.osm.pbf) | Karelia Republic | 5.53 | 42040 |
+| [Республика Коми](https://download.openstreetmap.fr/extracts/russia/northwestern_federal_district/komi_republic.osm.pbf) | Komi Republic | 5.77 | 50346 |
+| [Республика Мордовия](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/mordovia_republic.osm.pbf) | Mordovia Republic | 2.71 | 32063 |
+| [Республика Саха (Якутия)](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/sakha_republic.osm.pbf) | Sakha Republic (Yakutia) | 12.41 | 44530 |
+| [Республика Северная Осетия — Алания](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/north_ossetia_alania_republic.osm.pbf) | North Ossetia-Alania Republic | 0.93 | 15055 |
+| [Республика Татарстан](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/tatarstan_republic.osm.pbf) | Tatarstan Republic | 9.39 | 157686 |
+| [Республика Тыва](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/tuva_republic.osm.pbf) | Tuva Republic | 1.27 | 8442 |
+| [Республика Хакасия](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/khakassia_republic.osm.pbf) | Khakassia Republic | 1.84 | 21741 |
+| [Ростовская область](https://download.openstreetmap.fr/extracts/russia/southern_federal_district/rostov_oblast.osm.pbf) | Rostov Oblast | 8.28 | 123824 |
+| [Рязанская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/ryazan_oblast.osm.pbf) | Ryazan Oblast | 3.57 | 45932 |
+| [Самарская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/samara_oblast.osm.pbf) | Samara Oblast | 6.10 | 107763 |
+| [Саратовская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/saratov_oblast.osm.pbf) | Saratov Oblast | 5.79 | 79705 |
+| [Сахалинская область](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/sakhalin_oblast.osm.pbf) | Sakhalin Oblast | 2.17 | 28757 |
+| [Севастополь](https://download.openstreetmap.fr/extracts/europe/ukraine/sevastopol.osm.pbf) | Sevastopol | 0.57 | 15592 |
+| [Ставропольский край](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/stavropol_krai.osm.pbf) | Stavropol Krai | 4.25 | 63369 |
+| [Тамбовская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/tambov_oblast.osm.pbf) | Tambov Oblast | 3.40 | 45687 |
+| [Томская область](https://download.openstreetmap.fr/extracts/russia/siberian_federal_district/tomsk_oblast.osm.pbf) | Tomsk Oblast | 4.25 | 39280 |
+| [Тульская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/tula_oblast.osm.pbf) | Tula Oblast | 3.83 | 57136 |
+| [Тюменская область](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/tyumen_oblast.osm.pbf) | Tyumen Oblast | 4.99 | 70331 |
+| [Удмуртская Республика](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/udmurt_republic.osm.pbf) | Udmurt Republic | 4.51 | 61170 |
+| [Ульяновская область](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/ulyanovsk_oblast.osm.pbf) | Ulyanovsk Oblast | 3.59 | 66418 |
+| [Ханты-Мансийский автономный округ — Югра](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/khanty_mansi_autonomous_okrug.osm.pbf) | Khanty-Mansi Autonomous Okrug | 10.85 | 108727 |
+| [Челябинская область](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/chelyabinsk_oblast.osm.pbf) | Chelyabinsk Oblast | 7.48 | 134008 |
+| [Чеченская Республика](https://download.openstreetmap.fr/extracts/russia/north_caucasian_federal_district/chechen_republic.osm.pbf) | Chechen Republic | 1.77 | 27917 |
+| [Чувашская Республика](https://download.openstreetmap.fr/extracts/russia/volga_federal_district/chuvash_republic.osm.pbf) | Chuvash Republic | 3.04 | 53599 |
+| [Чукотский автономный округ](https://download.openstreetmap.fr/extracts/russia/far_eastern_federal_district/chukotka_autonomous_okrug.osm.pbf) | Chukotka Autonomous Okrug | 2.15 | 4581 |
+| [Ямало-Ненецкий автономный округ](https://download.openstreetmap.fr/extracts/russia/ural_federal_district/yamalo_nenets_autonomous_okrug.osm.pbf) | Yamalo-Nenets Autonomous Okrug | 4.92 | 30075 |
+| [Ярославская область](https://download.openstreetmap.fr/extracts/russia/central_federal_district/yaroslavl_oblast.osm.pbf) | Yaroslavl Oblast | 4.31 | 64691 |
