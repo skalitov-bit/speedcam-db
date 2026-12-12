@@ -314,3 +314,7 @@ Install both parts for nationwide coverage. Both include extra road cells along 
 | Казахстан - Восток | Kazakhstan East | 22.51 | 118862 |
 
 [OpenStreetMap contributors via Geofabrik](https://download.geofabrik.de/asia/kazakhstan/kazakhstan-261208.osm.pbf) · ODbL 1.0 · 495,326 ways · 250,655 distinct cells.
+
+### Грузия / Georgia
+
+[OpenStreetMap contributors via Geofabrik](https://download.geofabrik.de/europe/georgia/georgia-261211.osm.pbf) · ODbL 1.0 · 202,072 ways · 27,564 cells · 11.73 MiB.
