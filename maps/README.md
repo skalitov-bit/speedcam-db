@@ -318,3 +318,7 @@ Install both parts for nationwide coverage. Both include extra road cells along 
 ### Грузия / Georgia
 
 [OpenStreetMap contributors via Geofabrik](https://download.geofabrik.de/europe/georgia/georgia-261211.osm.pbf) · ODbL 1.0 · 202,072 ways · 27,564 cells · 11.73 MiB.
+
+### Украина / Ukraine
+
+[OpenStreetMap contributors via Geofabrik](https://download.geofabrik.de/europe/ukraine/ukraine-261223.osm.pbf) · ODbL 1.0 · 22 regional maps · 302,154 distinct cells · 80.94 MiB in total. Kyiv is included in Kyiv Oblast. These packages exclude Donetsk and Luhansk oblasts, Crimea and Sevastopol.
